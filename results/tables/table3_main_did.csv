@@ -1,0 +1,10 @@
+outcome,treated_mean_year1,n,n_treated,estimate,ci_low,ci_high,p
+Employed (round 1 to round 5),0.6904,29003,1514,-0.0527,-0.0747,-0.0308,0.0
+"Wage income ($1,000s)",40.1778,29578,1555,-2.7363,-5.0691,-0.4036,0.0215
+Days of work missed due to illness or injury,5.0091,17976,737,15.7522,13.5671,17.9372,0.0
+Uninsured all year,0.069,29578,1555,-0.0233,-0.0369,-0.0097,0.0008
+Any private coverage,0.6787,29578,1555,-0.0067,-0.0201,0.0068,0.3309
+Public coverage only,0.2524,29578,1555,0.03,0.0163,0.0436,0.0
+Delayed or went without care due to cost,0.1037,29427,1539,-0.0052,-0.0276,0.0172,0.6472
+Log total health spending,7.6681,29578,1555,2.4232,2.2773,2.5692,0.0
+"Out-of-pocket spending ($1,000s)",1.4713,29578,1555,0.7078,-0.011,1.4265,0.0536
