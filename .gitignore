@@ -1,0 +1,5 @@
+data/raw/*.zip
+data/work/
+__pycache__/
+*.pyc
+.DS_Store
